@@ -1,0 +1,27 @@
+# Copy to config.yaml and edit. No secrets in this file.
+channel:
+  name: "Deep Curiosity History"
+schedule:
+  timezone: "Asia/Karachi"
+  # Prime slots: 17:00 PKT = DE 13:00 UK 12:00 US-East 07:00
+  #              23:00 PKT = DE 19:00 UK 18:00 US-East 13:00
+  long_times: ["17:00", "23:00"]
+  # 6 Shorts, 4-hour gap, every timezone's day covered
+  short_times: ["04:00", "08:00", "12:00", "16:00", "20:00", "00:00"]
+limits:
+  daily_uploads: 8        # 2 long + 6 Shorts, inside new-channel cap
+audience:
+  countries: ["UK", "DE", "US", "CA"]
+  language: "en"
+hardware:
+  # 8GB RAM, no graphic card: CPU-only, lightweight, one render at a time
+  render_preset: "veryfast"     # ultrafast agar slow lage, quality thodi kam
+  render_threads: 2             # CPU cores ka hissa, baqi system ke liye
+  max_parallel_renders: 1       # ek waqt mein ek render, queue se
+  memory_limit_mb: 4096         # ffmpeg ko is se zyada RAM nahi
+  long_resolution: "1280x720"   # 720p, stock bhi 720p download karo
+  short_resolution: "720x1280"  # vertical Shorts, halka render
+paths:
+  data_dir: "data"
+  token_file: "data/youtube-token.json"          # YOUR OAuth token, never share
+  client_secret_file: "data/client_secret.json"  # YOUR Google Cloud client
