@@ -1,0 +1,12 @@
+services:
+  yt-auto:
+    build: .
+    # 8GB RAM, no GPU: hard memory cap, CPU share limited
+    mem_limit: 4g
+    cpus: 2.0
+    volumes:
+      - ./data:/app/data
+      - ./config.yaml:/app/config.yaml:ro
+    env_file:
+      - .env
+    command: ["python", "-m", "yt_auto", "run-daily"]
