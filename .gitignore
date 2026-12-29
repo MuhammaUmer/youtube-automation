@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.env
+*.env
+!*.env.example
+credentials*.json
+token*.json
+*.db
+*.sqlite*
+*.log
+.venv/
+venv/
+output/
+outputs/
+data/
+*.csv
+!sample*.csv
