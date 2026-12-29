@@ -1,0 +1,6 @@
+# Daily batch, baghair Muse ke. crontab -e mein ye line dalo.
+# Subah 06:00 PKT plan+queue bane, render queue ek ek karke chale,
+# uploads publishAt prime slots par schedule hon.
+0 6 * * * cd /path/to/youtube-automation-independent && python3 -m yt_auto run-daily --upload >> data/cron.log 2>&1
+# Windows par: Task Scheduler mein daily 06:00 par ye command chalao:
+# python -m yt_auto run-daily --upload
